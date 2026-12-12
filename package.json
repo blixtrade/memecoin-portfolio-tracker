@@ -1,0 +1,49 @@
+{
+  "name": "memecoin-portfolio-tracker",
+  "version": "1.0.0",
+  "description": "Memecoin portfolio tracker for Solana: every pump.fun and launchpad coin a wallet holds, what each is worth, and the total, live in your terminal. Works for any wallet, no login. memecoinapi.com",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "memecoin-portfolio-tracker": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "memecoin",
+    "solana",
+    "pumpfun",
+    "pump-fun",
+    "crypto",
+    "memecoin-api",
+    "solana-api",
+    "web3",
+    "portfolio",
+    "portfolio-tracker",
+    "wallet-tracker",
+    "solana-wallet",
+    "token-balances",
+    "net-worth",
+    "pumpfun-api",
+    "cli",
+    "nodejs",
+    "crypto-portfolio",
+    "phantom"
+  ],
+  "homepage": "https://memecoinapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixtrade/memecoin-portfolio-tracker.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
