@@ -7,14 +7,14 @@ Memecoin portfolio tracker for Solana: every pump.fun and launchpad coin a walle
   &nbsp;<a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a>
 </p>
 
-![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![npm version](https://img.shields.io/npm/v/memecoin-portfolio-tracker?color=14f195)](https://www.npmjs.com/package/memecoin-portfolio-tracker) [![npm downloads](https://img.shields.io/npm/dm/memecoin-portfolio-tracker)](https://www.npmjs.com/package/memecoin-portfolio-tracker) ![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
 
 ## Quick start
 
 ```bash
 export MEMECOINAPI_KEY=c2a_your_key        # PowerShell: $env:MEMECOINAPI_KEY="c2a_your_key"
-npx github:blixtrade/memecoin-portfolio-tracker AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv
-npx github:blixtrade/memecoin-portfolio-tracker AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv --all --watch
+npx memecoin-portfolio-tracker AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv
+npx memecoin-portfolio-tracker AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv --all --watch
 ```
 
 Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Calls cost a fraction of a cent each from prepaid credit; see [pricing](https://memecoinapi.com/pricing).
@@ -34,7 +34,7 @@ Cky1ydrKskNpYLxerDUHCiF6pVrqUaCkAEkd5Brgpump  10      -      -      -
 ## Use it from Node
 
 ```bash
-npm install github:blixtrade/memecoin-portfolio-tracker
+npm install memecoin-portfolio-tracker
 ```
 
 ```js
