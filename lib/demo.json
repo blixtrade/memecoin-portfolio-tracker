@@ -1,0 +1,29 @@
+{
+  "routes": {
+    "/v1/memecoin/wallet/[^/]+/holdings": "wallet-holdings"
+  },
+  "args": {
+    "_": [
+      "AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv"
+    ]
+  },
+  "fixtures": {
+    "wallet-holdings": {
+      "wallet": "AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv",
+      "holdings": [
+        {
+          "mint": "Cky1ydrKskNpYLxerDUHCiF6pVrqUaCkAEkd5Brgpump",
+          "amount": 10,
+          "price_usd": null,
+          "value_usd": null,
+          "launchpad": null
+        }
+      ],
+      "count": 1,
+      "value_usd": 0,
+      "unpriced": 1,
+      "note": "Launchpad coins only (pump.fun, LetsBonk, Bags\u2026). Pass all=true for every token.",
+      "source": "Token accounts read on chain; prices from Jupiter."
+    }
+  }
+}
