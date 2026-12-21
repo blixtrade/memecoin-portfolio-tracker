@@ -4,14 +4,18 @@
   "description": "Memecoin portfolio tracker for Solana: every pump.fun and launchpad coin a wallet holds, what each is worth, and the total, live in your terminal. Works for any wallet, no login. memecoinapi.com",
   "type": "module",
   "main": "index.js",
-  "exports": "./index.js",
+  "exports": {
+    "types": "./index.d.ts",
+    "import": "./index.js"
+  },
   "bin": {
     "memecoin-portfolio-tracker": "cli.js"
   },
   "files": [
     "index.js",
     "cli.js",
-    "lib"
+    "lib",
+    "index.d.ts"
   ],
   "scripts": {
     "test": "node --test"
@@ -48,5 +52,6 @@
   },
   "bugs": {
     "url": "https://github.com/blixtrade/memecoin-portfolio-tracker/issues"
-  }
+  },
+  "types": "./index.d.ts"
 }
