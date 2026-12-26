@@ -22,5 +22,6 @@ export interface CallOptions {
 }
 
 export declare function holdings(...args: any[]): any;
+export declare function csv(data: any): string;
 export declare function view(data: any): string;
 export declare function run(args: { _: string[]; [key: string]: unknown }): Promise<{ data: any; text: string } | null>;
