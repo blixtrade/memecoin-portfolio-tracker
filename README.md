@@ -46,6 +46,13 @@ npx github:blixtrade/memecoin-portfolio-tracker --demo
 
 Runs against bundled mainnet sample data with zero signup. Add `--json` for machine output or `--no-color` for plain text.
 
+Export one snapshot with `--csv`. Missing prices and other unknown values produce empty cells.
+Use this flag separately from `--json` and `--watch`.
+
+```bash
+npx memecoin-portfolio-tracker --demo --csv > holdings.csv
+```
+
 ## Quick start
 
 ```bash
