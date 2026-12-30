@@ -1,6 +1,6 @@
 {
   "name": "memecoin-portfolio-tracker",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Memecoin portfolio tracker for Solana: every pump.fun and launchpad coin a wallet holds, what each is worth, and the total, live in your terminal. Works for any wallet, no login. memecoinapi.com",
   "type": "module",
   "main": "index.js",
